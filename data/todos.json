@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-28T14:35:31Z",
+  "generated_at": "2026-12-29T13:43:52Z",
   "todos": [
     {
       "scope": "conference",
@@ -19,17 +19,10 @@
     },
     {
       "scope": "conference",
-      "id": "ec-2027",
-      "kind": "edition",
-      "url": "https://ec27.sigecom.org/",
-      "reason": "https://ec27.sigecom.org/ does not show an edition year the adapter recognises, expected 2027; the 2027 site is probably not published at this address yet"
-    },
-    {
-      "scope": "conference",
       "id": "ecc-2027",
-      "kind": "no-adapter",
+      "kind": "robots",
       "url": "https://ecc27.euca-ecc.org/",
-      "reason": "no official-site adapter for series 'ecc' yet; add confdl/official/ecc.py written against this site's pages Meanwhile its dates are shown from a secondary source (IFAC conference calendar).",
+      "reason": "not crawled: robots.txt is access-restricted (HTTP 403); treating site as disallowed. robots.txt is never bypassed; this conference needs data entered by other permitted means Meanwhile its dates are shown from a secondary source (IFAC conference calendar).",
       "secondary": "ifac"
     },
     {
@@ -38,13 +31,6 @@
       "kind": "partial",
       "url": "https://2027.emnlp.org/",
       "reason": "published without location: not found where the adapter reads them"
-    },
-    {
-      "scope": "conference",
-      "id": "eusipco-2027",
-      "kind": "fetch",
-      "url": "https://eusipco2027.de/",
-      "reason": "official site could not be reached (host unreachable (URLError: <urlopen error _ssl.c:994: The handshake operation timed out>))"
     },
     {
       "scope": "conference",
@@ -60,13 +46,6 @@
       "kind": "robots",
       "url": "https://globecom2027.ieee-globecom.org/",
       "reason": "not crawled: robots.txt is access-restricted (HTTP 401); treating site as disallowed. robots.txt is never bypassed; this conference needs data entered by other permitted means"
-    },
-    {
-      "scope": "conference",
-      "id": "hri-2027",
-      "kind": "edition",
-      "url": "https://humanrobotinteraction.org/2027/",
-      "reason": "https://humanrobotinteraction.org/2027/ does not show an edition year the adapter recognises, expected 2027; the 2027 site is probably not published at this address yet"
     },
     {
       "scope": "conference",
