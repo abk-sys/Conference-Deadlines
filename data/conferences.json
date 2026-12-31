@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T12:57:50Z",
+  "generated_at": "2026-12-31T13:18:50Z",
   "note": "Deadlines, dates and locations are read from official conference pages; see each record's evidence; records with source 'secondary' come from the third-party listing named in 'secondary' because the official site could not be read. 'rounds' is derived from 'deadlines'. 'rating' and 'keywords' are editorial (config/series.json), not taken from any website.",
   "series": {
     "aaai": {
@@ -640,7 +640,7 @@
       ],
       "source": "official",
       "origin": "directory",
-      "last_verified": "2026-12-30",
+      "last_verified": "2026-12-31",
       "stale": false,
       "rating": 5,
       "keywords": [
@@ -712,7 +712,7 @@
       ],
       "source": "official",
       "origin": "manual",
-      "last_verified": "2026-12-30",
+      "last_verified": "2026-12-31",
       "stale": false,
       "rating": 5,
       "keywords": [
@@ -800,7 +800,7 @@
         "url": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/sdm.yml"
       },
       "origin": "manual",
-      "last_verified": "2026-12-30",
+      "last_verified": "2026-12-31",
       "stale": false,
       "rating": 3,
       "keywords": [
@@ -874,7 +874,7 @@
         "url": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/globecom.yml"
       },
       "origin": "manual",
-      "last_verified": "2026-12-30",
+      "last_verified": "2026-12-31",
       "stale": false,
       "rating": 3,
       "keywords": [
@@ -959,7 +959,7 @@
       ],
       "source": "official",
       "origin": "manual",
-      "last_verified": "2026-12-30",
+      "last_verified": "2026-12-31",
       "stale": false,
       "rating": 5,
       "keywords": [
@@ -1031,7 +1031,7 @@
       ],
       "source": "official",
       "origin": "directory",
-      "last_verified": "2026-12-30",
+      "last_verified": "2026-12-31",
       "stale": false,
       "rating": 5,
       "keywords": [
@@ -1107,7 +1107,7 @@
       ],
       "source": "official",
       "origin": "manual",
-      "last_verified": "2026-12-30",
+      "last_verified": "2026-12-31",
       "stale": false,
       "rating": 4,
       "keywords": [
@@ -1179,7 +1179,7 @@
       ],
       "source": "official",
       "origin": "manual",
-      "last_verified": "2026-12-30",
+      "last_verified": "2026-12-31",
       "stale": false,
       "rating": 3,
       "keywords": [
@@ -1254,7 +1254,7 @@
         "url": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/soda.yml"
       },
       "origin": "manual",
-      "last_verified": "2026-12-30",
+      "last_verified": "2026-12-31",
       "stale": false,
       "rating": 5,
       "keywords": [
@@ -1342,7 +1342,7 @@
         "url": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aaai.yml"
       },
       "origin": "directory",
-      "last_verified": "2026-12-30",
+      "last_verified": "2026-12-31",
       "stale": false,
       "rating": 5,
       "keywords": [
@@ -1427,7 +1427,7 @@
       ],
       "source": "official",
       "origin": "manual",
-      "last_verified": "2026-12-30",
+      "last_verified": "2026-12-31",
       "stale": false,
       "rating": 5,
       "keywords": [
@@ -1499,7 +1499,7 @@
       ],
       "source": "official",
       "origin": "manual",
-      "last_verified": "2026-12-30",
+      "last_verified": "2026-12-31",
       "stale": false,
       "rating": 4,
       "keywords": [
@@ -1617,7 +1617,7 @@
       ],
       "source": "official",
       "origin": "directory",
-      "last_verified": "2026-12-30",
+      "last_verified": "2026-12-31",
       "stale": false,
       "rating": 3,
       "keywords": [
@@ -1690,7 +1690,7 @@
       ],
       "source": "official",
       "origin": "manual",
-      "last_verified": "2026-12-30",
+      "last_verified": "2026-12-31",
       "stale": false,
       "rating": 5,
       "keywords": [
@@ -1699,91 +1699,6 @@
         "control",
         "perception",
         "experiments"
-      ]
-    },
-    {
-      "id": "hri-2027",
-      "series": "hri",
-      "year": 2027,
-      "name": "HRI 2027",
-      "website": "https://humanrobotinteraction.org/2027/",
-      "dates_url": "https://humanrobotinteraction.org/2027/",
-      "deadline": "2026-09-18",
-      "deadline_label": "Submission Deadline",
-      "abstract_deadline": "2026-09-11",
-      "deadlines": [
-        {
-          "kind": "abstract",
-          "track": "",
-          "label": "Abstract Submission Deadline",
-          "date": "2026-09-11",
-          "date_text": "September 11, 2026",
-          "evidence": [
-            {
-              "url": "https://humanrobotinteraction.org/2027/",
-              "quote": "Abstract Submission Deadline September 11, 2026"
-            }
-          ]
-        },
-        {
-          "kind": "paper",
-          "track": "",
-          "label": "Submission Deadline",
-          "date": "2026-09-18",
-          "date_text": "September 18, 2026",
-          "evidence": [
-            {
-              "url": "https://humanrobotinteraction.org/2027/",
-              "quote": "Submission Deadline September 18, 2026"
-            }
-          ]
-        }
-      ],
-      "rounds": [
-        {
-          "track": "",
-          "abstract_deadline": "2026-09-11",
-          "abstract_label": "Abstract Submission Deadline",
-          "deadline": "2026-09-18",
-          "deadline_label": "Submission Deadline"
-        }
-      ],
-      "location": "Santa Clara, CA, USA",
-      "conference_dates": "March 8–12, 2027",
-      "conference_start": "2027-03-08",
-      "conference_end": "2027-03-12",
-      "evidence": {
-        "edition": {
-          "url": "https://humanrobotinteraction.org/2027/",
-          "quote": "HRI 2027"
-        },
-        "location": [
-          {
-            "url": "https://humanrobotinteraction.org/2027/",
-            "quote": "March 8–12, 2027 Santa Clara, CA, USA"
-          }
-        ],
-        "conference_dates": [
-          {
-            "url": "https://humanrobotinteraction.org/2027/",
-            "quote": "March 8–12, 2027"
-          }
-        ]
-      },
-      "official_pages": [
-        "https://humanrobotinteraction.org/2027/"
-      ],
-      "source": "official",
-      "origin": "manual",
-      "last_verified": "2026-12-30",
-      "stale": false,
-      "rating": 4,
-      "keywords": [
-        "human-robot interaction",
-        "robotics",
-        "HCI",
-        "user studies",
-        "design"
       ]
     },
     {
@@ -1806,7 +1721,7 @@
           "evidence": [
             {
               "url": "https://2027.ieeeicassp.org/important-dates/",
-              "quote": "23 Sep 2026 schedule 10:16 am Full Paper Submission Deadline"
+              "quote": "23 Sep 2026 schedule 9:31 pm Full Paper Submission Deadline"
             }
           ]
         }
@@ -1848,7 +1763,7 @@
       ],
       "source": "official",
       "origin": "directory",
-      "last_verified": "2026-12-30",
+      "last_verified": "2026-12-31",
       "stale": false,
       "rating": 4,
       "keywords": [
@@ -1934,7 +1849,7 @@
       ],
       "source": "official",
       "origin": "directory",
-      "last_verified": "2026-12-30",
+      "last_verified": "2026-12-31",
       "stale": false,
       "rating": 5,
       "keywords": [
@@ -2026,7 +1941,7 @@
       ],
       "source": "official",
       "origin": "manual",
-      "last_verified": "2026-12-30",
+      "last_verified": "2026-12-31",
       "stale": false,
       "rating": 4,
       "keywords": [
@@ -2111,7 +2026,7 @@
       ],
       "source": "official",
       "origin": "directory",
-      "last_verified": "2026-12-30",
+      "last_verified": "2026-12-31",
       "stale": false,
       "rating": 4,
       "keywords": [
@@ -2196,7 +2111,7 @@
       ],
       "source": "official",
       "origin": "manual",
-      "last_verified": "2026-12-30",
+      "last_verified": "2026-12-31",
       "stale": false,
       "rating": 4,
       "keywords": [
@@ -2268,7 +2183,7 @@
       ],
       "source": "official",
       "origin": "manual",
-      "last_verified": "2026-12-30",
+      "last_verified": "2026-12-31",
       "stale": false,
       "rating": 3,
       "keywords": [
@@ -2341,7 +2256,7 @@
       ],
       "source": "official",
       "origin": "manual",
-      "last_verified": "2026-12-30",
+      "last_verified": "2026-12-31",
       "stale": false,
       "rating": 3,
       "keywords": [
@@ -2413,7 +2328,7 @@
       ],
       "source": "official",
       "origin": "directory",
-      "last_verified": "2026-12-30",
+      "last_verified": "2026-12-31",
       "stale": false,
       "rating": 4,
       "keywords": [
@@ -2498,7 +2413,7 @@
       ],
       "source": "official",
       "origin": "manual",
-      "last_verified": "2026-12-30",
+      "last_verified": "2026-12-31",
       "stale": false,
       "rating": 5,
       "keywords": [
@@ -2568,7 +2483,7 @@
         "url": "https://ifac-control.org/conferences/ecc-2027/"
       },
       "origin": "manual",
-      "last_verified": "2026-12-30",
+      "last_verified": "2026-12-31",
       "stale": false,
       "rating": 3,
       "keywords": [
@@ -2640,7 +2555,7 @@
       ],
       "source": "official",
       "origin": "manual",
-      "last_verified": "2026-12-30",
+      "last_verified": "2026-12-31",
       "stale": false,
       "rating": 5,
       "keywords": [
@@ -2726,7 +2641,7 @@
       ],
       "source": "official",
       "origin": "directory",
-      "last_verified": "2026-12-30",
+      "last_verified": "2026-12-31",
       "stale": false,
       "rating": 4,
       "keywords": [
@@ -2812,7 +2727,7 @@
       ],
       "source": "official",
       "origin": "manual",
-      "last_verified": "2026-12-30",
+      "last_verified": "2026-12-31",
       "stale": false,
       "rating": 4,
       "keywords": [
@@ -2884,7 +2799,7 @@
       ],
       "source": "official",
       "origin": "manual",
-      "last_verified": "2026-12-30",
+      "last_verified": "2026-12-31",
       "stale": false,
       "rating": 3,
       "keywords": [
@@ -2970,7 +2885,7 @@
       ],
       "source": "official",
       "origin": "directory",
-      "last_verified": "2026-12-30",
+      "last_verified": "2026-12-31",
       "stale": false,
       "rating": 5,
       "keywords": [
@@ -3055,7 +2970,7 @@
       ],
       "source": "official",
       "origin": "manual",
-      "last_verified": "2026-12-30",
+      "last_verified": "2026-12-31",
       "stale": false,
       "rating": 4,
       "keywords": [
@@ -3127,7 +3042,7 @@
       ],
       "source": "official",
       "origin": "directory",
-      "last_verified": "2026-12-30",
+      "last_verified": "2026-12-31",
       "stale": false,
       "rating": 5,
       "keywords": [
@@ -3199,7 +3114,7 @@
       ],
       "source": "official",
       "origin": "directory",
-      "last_verified": "2026-12-30",
+      "last_verified": "2026-12-31",
       "stale": false,
       "rating": 3,
       "keywords": [
@@ -3284,7 +3199,7 @@
       ],
       "source": "official",
       "origin": "directory",
-      "last_verified": "2026-12-30",
+      "last_verified": "2026-12-31",
       "stale": false,
       "rating": 5,
       "keywords": [
@@ -3356,7 +3271,7 @@
       ],
       "source": "official",
       "origin": "manual",
-      "last_verified": "2026-12-30",
+      "last_verified": "2026-12-31",
       "stale": false,
       "rating": 5,
       "keywords": [
@@ -3428,7 +3343,7 @@
       ],
       "source": "official",
       "origin": "manual",
-      "last_verified": "2026-12-30",
+      "last_verified": "2026-12-31",
       "stale": false,
       "rating": 4,
       "keywords": [
@@ -3514,7 +3429,7 @@
       ],
       "source": "official",
       "origin": "directory",
-      "last_verified": "2026-12-30",
+      "last_verified": "2026-12-31",
       "stale": false,
       "rating": 5,
       "keywords": [
@@ -3599,7 +3514,7 @@
       ],
       "source": "official",
       "origin": "directory",
-      "last_verified": "2026-12-30",
+      "last_verified": "2026-12-31",
       "stale": false,
       "rating": 5,
       "keywords": [
@@ -3608,125 +3523,6 @@
         "optimization",
         "learning theory",
         "methods + theory"
-      ]
-    },
-    {
-      "id": "kdd-2027",
-      "series": "kdd",
-      "year": 2027,
-      "name": "KDD 2027",
-      "website": "https://kdd2027.kdd.org/",
-      "dates_url": "https://kdd2027.kdd.org/research-track-call-for-papers/",
-      "deadline": "2027-01-25",
-      "deadline_label": "Research Track Second Cycle: Paper Deadline",
-      "abstract_deadline": "2027-01-18",
-      "deadlines": [
-        {
-          "kind": "abstract",
-          "track": "Research Track, First Cycle",
-          "label": "Research Track First Cycle: Abstract Deadline",
-          "date": "2026-07-19",
-          "date_text": "Abstract Deadline: July 19, 2026",
-          "evidence": [
-            {
-              "url": "https://kdd2027.kdd.org/research-track-call-for-papers/",
-              "quote": "KDD 2027 First Cycle are: Abstract Deadline: July 19, 2026"
-            }
-          ]
-        },
-        {
-          "kind": "paper",
-          "track": "Research Track, First Cycle",
-          "label": "Research Track First Cycle: Paper Deadline",
-          "date": "2026-07-26",
-          "date_text": "Paper Deadline: July 26, 2026",
-          "evidence": [
-            {
-              "url": "https://kdd2027.kdd.org/research-track-call-for-papers/",
-              "quote": "KDD 2027 First Cycle are: Abstract Deadline: July 19, 2026 Paper Deadline: July 26, 2026"
-            }
-          ]
-        },
-        {
-          "kind": "abstract",
-          "track": "Research Track, Second Cycle",
-          "label": "Research Track Second Cycle: Abstract Deadline",
-          "date": "2027-01-18",
-          "date_text": "Abstract Deadline: January 18, 2027",
-          "evidence": [
-            {
-              "url": "https://kdd2027.kdd.org/research-track-call-for-papers/",
-              "quote": "KDD 2027 Second Cycle are: Abstract Deadline: January 18, 2027"
-            }
-          ]
-        },
-        {
-          "kind": "paper",
-          "track": "Research Track, Second Cycle",
-          "label": "Research Track Second Cycle: Paper Deadline",
-          "date": "2027-01-25",
-          "date_text": "Paper Deadline: January 25, 2027",
-          "evidence": [
-            {
-              "url": "https://kdd2027.kdd.org/research-track-call-for-papers/",
-              "quote": "KDD 2027 Second Cycle are: Abstract Deadline: January 18, 2027 Paper Deadline: January 25, 2027"
-            }
-          ]
-        }
-      ],
-      "rounds": [
-        {
-          "track": "Research Track, First Cycle",
-          "abstract_deadline": "2026-07-19",
-          "abstract_label": "Research Track First Cycle: Abstract Deadline",
-          "deadline": "2026-07-26",
-          "deadline_label": "Research Track First Cycle: Paper Deadline"
-        },
-        {
-          "track": "Research Track, Second Cycle",
-          "abstract_deadline": "2027-01-18",
-          "abstract_label": "Research Track Second Cycle: Abstract Deadline",
-          "deadline": "2027-01-25",
-          "deadline_label": "Research Track Second Cycle: Paper Deadline"
-        }
-      ],
-      "location": "San Jose, United States",
-      "conference_dates": "August 1–5, 2027",
-      "conference_start": "2027-08-01",
-      "conference_end": "2027-08-05",
-      "evidence": {
-        "edition": {
-          "url": "https://kdd2027.kdd.org/",
-          "quote": "KDD 2027"
-        },
-        "location": [
-          {
-            "url": "https://kdd2027.kdd.org/",
-            "quote": "ACM KDD 2027 | San Jose, United States"
-          }
-        ],
-        "conference_dates": [
-          {
-            "url": "https://kdd2027.kdd.org/",
-            "quote": "ACM KDD 2027 | San Jose, United States August 1–5, 2027"
-          }
-        ]
-      },
-      "official_pages": [
-        "https://kdd2027.kdd.org/",
-        "https://kdd2027.kdd.org/research-track-call-for-papers/"
-      ],
-      "source": "official",
-      "origin": "directory",
-      "last_verified": "2026-12-30",
-      "stale": false,
-      "rating": 5,
-      "keywords": [
-        "data mining",
-        "applied ML",
-        "graph learning",
-        "recommender systems",
-        "applied track"
       ]
     },
     {
@@ -3798,7 +3594,7 @@
       ],
       "source": "official",
       "origin": "directory",
-      "last_verified": "2026-12-30",
+      "last_verified": "2026-12-31",
       "stale": false,
       "rating": 5,
       "keywords": [
@@ -3870,7 +3666,7 @@
       ],
       "source": "official",
       "origin": "directory",
-      "last_verified": "2026-12-30",
+      "last_verified": "2026-12-31",
       "stale": false,
       "rating": 3,
       "keywords": [
@@ -3878,78 +3674,6 @@
         "deep learning",
         "computational intelligence",
         "applications"
-      ]
-    },
-    {
-      "id": "ec-2027",
-      "series": "ec",
-      "year": 2027,
-      "name": "EC 2027",
-      "website": "https://ec27.sigecom.org/",
-      "dates_url": "https://ec27.sigecom.org/",
-      "deadline": "2027-02-04",
-      "deadline_label": "Paper and two-page summary submission deadline",
-      "abstract_deadline": null,
-      "deadlines": [
-        {
-          "kind": "paper",
-          "track": "",
-          "label": "Paper and two-page summary submission deadline",
-          "date": "2027-02-04",
-          "date_text": "Thursday, February 4, 2027 (11:59 pm AoE)",
-          "evidence": [
-            {
-              "url": "https://ec27.sigecom.org/",
-              "quote": "Thursday, February 4, 2027 (11:59 pm AoE) Paper and two-page summary submission deadline"
-            }
-          ]
-        }
-      ],
-      "rounds": [
-        {
-          "track": "",
-          "abstract_deadline": null,
-          "abstract_label": null,
-          "deadline": "2027-02-04",
-          "deadline_label": "Paper and two-page summary submission deadline"
-        }
-      ],
-      "location": "Chicago, Illinois",
-      "conference_dates": "July 12-16, 2027",
-      "conference_start": "2027-07-12",
-      "conference_end": "2027-07-16",
-      "evidence": {
-        "edition": {
-          "url": "https://ec27.sigecom.org/",
-          "quote": "Home - EC 2027"
-        },
-        "location": [
-          {
-            "url": "https://ec27.sigecom.org/",
-            "quote": "The Twenty-Eighth ACM Conference on Economics and Computation (EC'27) will take place in Chicago, Illinois, between July 12-16, 2027."
-          }
-        ],
-        "conference_dates": [
-          {
-            "url": "https://ec27.sigecom.org/",
-            "quote": "The Twenty-Eighth ACM Conference on Economics and Computation (EC'27) will take place in Chicago, Illinois, between July 12-16, 2027."
-          }
-        ]
-      },
-      "official_pages": [
-        "https://ec27.sigecom.org/"
-      ],
-      "source": "official",
-      "origin": "manual",
-      "last_verified": "2026-12-30",
-      "stale": false,
-      "rating": 5,
-      "keywords": [
-        "game theory",
-        "mechanism design",
-        "economics",
-        "algorithms",
-        "theory + empirical"
       ]
     },
     {
@@ -4013,7 +3737,7 @@
       ],
       "source": "official",
       "origin": "manual",
-      "last_verified": "2026-12-30",
+      "last_verified": "2026-12-31",
       "stale": false,
       "rating": 3,
       "keywords": [
@@ -4085,7 +3809,7 @@
       ],
       "source": "official",
       "origin": "manual",
-      "last_verified": "2026-12-30",
+      "last_verified": "2026-12-31",
       "stale": false,
       "rating": 2,
       "keywords": [
@@ -4158,7 +3882,7 @@
       ],
       "source": "official",
       "origin": "directory",
-      "last_verified": "2026-12-30",
+      "last_verified": "2026-12-31",
       "stale": false,
       "rating": 4,
       "keywords": [
@@ -4244,7 +3968,7 @@
       ],
       "source": "official",
       "origin": "manual",
-      "last_verified": "2026-12-30",
+      "last_verified": "2026-12-31",
       "stale": false,
       "rating": 4,
       "keywords": [
@@ -4316,7 +4040,7 @@
       ],
       "source": "official",
       "origin": "directory",
-      "last_verified": "2026-12-30",
+      "last_verified": "2026-12-31",
       "stale": false,
       "rating": 4,
       "keywords": [
@@ -4389,7 +4113,7 @@
       ],
       "source": "official",
       "origin": "directory",
-      "last_verified": "2026-12-30",
+      "last_verified": "2026-12-31",
       "stale": false,
       "rating": 5,
       "keywords": [
@@ -4481,7 +4205,7 @@
       ],
       "source": "official",
       "origin": "manual",
-      "last_verified": "2026-12-30",
+      "last_verified": "2026-12-31",
       "stale": false,
       "rating": 5,
       "keywords": [
@@ -4554,7 +4278,7 @@
       ],
       "source": "official",
       "origin": "manual",
-      "last_verified": "2026-12-30",
+      "last_verified": "2026-12-31",
       "stale": false,
       "rating": 3,
       "keywords": [
@@ -4620,7 +4344,7 @@
       ],
       "source": "official",
       "origin": "rollover",
-      "last_verified": "2026-12-30",
+      "last_verified": "2026-12-31",
       "stale": false,
       "rating": 5,
       "keywords": [
@@ -4704,7 +4428,7 @@
       ],
       "source": "official",
       "origin": "directory",
-      "last_verified": "2026-12-30",
+      "last_verified": "2026-12-31",
       "stale": false,
       "rating": 5,
       "keywords": [
@@ -4789,7 +4513,7 @@
       ],
       "source": "official",
       "origin": "directory",
-      "last_verified": "2026-12-30",
+      "last_verified": "2026-12-31",
       "stale": false,
       "rating": 3,
       "keywords": [
