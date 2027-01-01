@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T13:18:50Z",
+  "generated_at": "2027-01-01T13:49:10Z",
   "todos": [
     {
       "scope": "conference",
@@ -16,13 +16,6 @@
       "kind": "no-deadline",
       "url": "https://acc2028.a2c2.org/",
       "reason": "official pages do not (yet) state a paper deadline in the place this adapter reads: paper deadline label /ACC Manuscript Submission/ not found on https://acc2028.a2c2.org/"
-    },
-    {
-      "scope": "conference",
-      "id": "ec-2027",
-      "kind": "edition",
-      "url": "https://ec27.sigecom.org/",
-      "reason": "https://ec27.sigecom.org/ does not show an edition year the adapter recognises, expected 2027; the 2027 site is probably not published at this address yet"
     },
     {
       "scope": "conference",
@@ -56,13 +49,6 @@
     },
     {
       "scope": "conference",
-      "id": "hri-2027",
-      "kind": "edition",
-      "url": "https://humanrobotinteraction.org/2027/",
-      "reason": "https://humanrobotinteraction.org/2027/ does not show an edition year the adapter recognises, expected 2027; the 2027 site is probably not published at this address yet"
-    },
-    {
-      "scope": "conference",
       "id": "icaps-2028",
       "kind": "no-deadline",
       "url": "https://icaps28.icaps-conference.org/",
@@ -81,13 +67,6 @@
       "kind": "not-published",
       "url": "https://2028.ieeeicip.org/",
       "reason": "the 2028 dates page is not published yet (HTTP 404 for https://2028.ieeeicip.org/important-dates/)"
-    },
-    {
-      "scope": "conference",
-      "id": "kdd-2027",
-      "kind": "robots",
-      "url": "https://kdd2027.kdd.org/",
-      "reason": "not crawled: robots.txt is access-restricted (HTTP 403); treating site as disallowed. robots.txt is never bypassed; this conference needs data entered by other permitted means"
     },
     {
       "scope": "conference",
